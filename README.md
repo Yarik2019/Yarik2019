@@ -89,4 +89,4 @@ I'm a 25-year-old **JavaScript / TypeScript** developer passionate about creatin
 <p align="center">
   <img src="https://skillicons.dev/icons?i=js,ts,html,css,react,nextjs,redux,vue,nuxtjs,sass,tailwind,nodejs,express,mongodb,git,github,vscode,figma&perline=9" alt="Skills" />
 </p>
-# Yarik2019
+
